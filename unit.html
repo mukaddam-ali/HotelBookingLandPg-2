@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skyline Suite — Pompano Beach Pointe</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======== NAVBAR ======== -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__brand">
+        <span class="nav__brand-mark">PBP</span>
+        <div class="nav__brand-text">
+          <span>Pompano Beach Pointe</span>
+          <small>Elevated Residences</small>
+        </div>
+      </a>
+      <div class="nav__links">
+        <a href="index.html">Residences</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#pricing">Pricing</a>
+      </div>
+      <div class="nav__cta">
+        <a href="index.html#inquiry" class="btn-ghost">Inquire</a>
+        <a href="index.html#inquiry" class="btn-solid">Book Now</a>
+      </div>
+      <button class="nav__burger" id="burger" aria-label="Open Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mob-menu" id="mob-menu">
+    <div class="mob-menu__top">
+      <a href="index.html" class="nav__brand">
+        <span class="nav__brand-mark">PBP</span>
+        <div class="nav__brand-text">
+          <span>Pompano Beach Pointe</span>
+        </div>
+      </a>
+      <button class="mob-menu__close" id="mob-close" aria-label="Close Menu">&times;</button>
+    </div>
+    <div class="mob-menu__links">
+      <a href="index.html">Residences</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#corporate">Corporate Housing</a>
+    </div>
+    <div class="mob-menu__cta">
+      <a href="index.html#inquiry" class="btn-solid btn-full">Book Now</a>
+    </div>
+  </div>
+
+  <!-- ======== UNIT MAIN ======== -->
+  <main class="unit-page-main">
+    <div class="container">
+      
+      <!-- Back Link -->
+      <a href="index.html" class="unit-back-link">
+        &larr; Return to Residences
+      </a>
+
+      <!-- Hero Gallery -->
+      <div class="unit-hero-grid reveal">
+        <img src="../ExtractedAssets/SE5th - New Website/SE5TH Property Pictures/2250 SE 5th St_26.jpg" alt="Skyline Suite Interior" class="unit-hero-img unit-hero-img--main" onerror="this.src='https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200&q=80'" />
+        <img src="../ExtractedAssets/SE5th - New Website/SE5TH Property Pictures/Pool.jpeg" alt="Pool Area" class="unit-hero-img" onerror="this.src='https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=80'" />
+        <img src="../ExtractedAssets/SE5th - New Website/SE5TH Property Pictures/2250 SE 5th St_33.jpg" alt="Bedroom View" class="unit-hero-img" onerror="this.src='https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80'" />
+      </div>
+
+      <!-- Split Detail Content -->
+      <div class="unit-content-split">
+        
+        <!-- Left: Details -->
+        <div class="unit-details-left reveal">
+          <h1 class="unit-heading"><em>Skyline</em> Suite</h1>
+          
+          <div class="unit-stats-strip">
+            <span>2 Bedrooms</span>
+            <span>2 Bathrooms</span>
+            <span>Up to 4 Guests</span>
+            <span>1,200 sq ft</span>
+          </div>
+
+          <p class="unit-description">
+            Experience the pinnacle of boutique living. The Skyline Suite offers an expansive, sun-drenched floor plan designed for those who appreciate coastal luxury paired with effortless convenience. 
+            <br/><br/>
+            Whether you're visiting Pompano Beach for a weekend escape or an extended corporate relocation, every detail is meticulously curated to foster a sense of calm and inspiration. Enjoy a fully-equipped chef's kitchen, private balcony, and direct access to resort-style amenities.
+          </p>
+
+          <div class="unit-amenities">
+            <h3>Curated Comforts</h3>
+            <div class="unit-amenities-grid">
+              <div class="unit-amenity-item">
+                <span class="icon">&#9889;</span>
+                <div>
+                  <strong>Gigabit Wi-Fi</strong>
+                  <p>Ultra-fast connectivity for seamless remote work.</p>
+                </div>
+              </div>
+              <div class="unit-amenity-item">
+                <span class="icon">&#127968;</span>
+                <div>
+                  <strong>Chef's Kitchen</strong>
+                  <p>Fully stocked with premium appliances and cookware.</p>
+                </div>
+              </div>
+              <div class="unit-amenity-item">
+                <span class="icon">&#128062;</span>
+                <div>
+                  <strong>Pet Friendly</strong>
+                  <p>Your furry companions are welcome here.</p>
+                </div>
+              </div>
+              <div class="unit-amenity-item">
+                <span class="icon">&#128663;</span>
+                <div>
+                  <strong>Secure Parking</strong>
+                  <p>Complimentary dedicated spot included.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Glass Booking Widget -->
+        <div class="unit-details-right reveal rd-1">
+          <div class="unit-booking-card">
+            <div class="booking-price">
+              $250<span>/night</span>
+            </div>
+            <form class="booking-form form-grid">
+              <div class="form-group">
+                <label>Check-in</label>
+                <input type="date" id="unit-checkin" required />
+              </div>
+              <div class="form-group">
+                <label>Check-out</label>
+                <input type="date" id="unit-checkout" required />
+              </div>
+              <div class="form-group" style="grid-column: 1 / -1;">
+                <label>Guests</label>
+                <select>
+                  <option>1 Guest</option>
+                  <option selected>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                </select>
+              </div>
+              <div class="form-group" style="grid-column: 1 / -1;">
+                <label>Stay Type</label>
+                <select>
+                  <option>Short Stay (1-29 nights)</option>
+                  <option>Monthly (30+ nights)</option>
+                  <option>Corporate Housing</option>
+                </select>
+              </div>
+              <button type="button" class="btn-solid btn-full" style="grid-column: 1 / -1; margin-top: 8px;" onclick="alert('Redirecting to Stripe to pay 50% holding deposit...')">
+                Request Booking
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="nav__brand-mark">PBP</span>
+          <div class="nav__brand-text">
+            <span>Pompano Beach Pointe</span>
+            <small>Elevated Residences</small>
+          </div>
+        </div>
+        <p class="footer-desc">Premium furnished residences in South Florida. Extended stays, corporate housing, and flexible living — all direct, no middlemen.</p>
+      </div>
+      <div class="footer-mid">
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html#residences">Residences</a></li>
+            <li><a href="index.html#experience">Experience</a></li>
+            <li><a href="index.html#pricing">Pricing</a></li>
+            <li><a href="index.html#corporate">Corporate</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Stay Types</h4>
+          <ul>
+            <li><a href="#">Short-Term Stays</a></li>
+            <li><a href="#">Monthly Rentals</a></li>
+            <li><a href="#">Corporate Housing</a></li>
+            <li><a href="#">Travel Nurse Housing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:9543209267">(954) 320-9267</a></li>
+            <li><a href="mailto:info@StayPBPointe.com">info@StayPBPointe.com</a></li>
+            <li>2250 SE 5th Street</li>
+            <li>Pompano Beach, FL</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Pompano Beach Pointe Residences. All rights reserved.</p>
+        <div><a href="#">Privacy</a><a href="#">Terms</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Float CTA -->
+  <div class="mob-cta">
+    <a href="#" class="btn-solid btn-full">Book Now</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
